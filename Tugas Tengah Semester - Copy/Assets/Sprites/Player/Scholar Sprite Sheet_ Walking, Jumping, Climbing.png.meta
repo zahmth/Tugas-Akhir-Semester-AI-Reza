@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: e1d7d4a4b5b79c6458d5554129f7ab57
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1256
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a33e4efa793e85243848a697d4f08166
+      internalID: -454082313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1256
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 609cbcba7d67a674db94086150450d18
+      internalID: 410482845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1256
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea5075f3c1af4e546bfcafcee47a1642
+      internalID: 336249642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1256
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6bd47a077db174f932efe6b05bc03d
+      internalID: -386667518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8059c97267a6b4a4b936f77947cdf2bd
+      internalID: -1816468851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 991
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 068bb1445b6881341b121dc02155e3a0
+      internalID: 532405746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 990
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf3fc89e8594084aa1f261f5fd2e1ed
+      internalID: -1622903780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 990
+        width: 256
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9870662796d0e364abfdf63f20d4eb80
+      internalID: -2101808932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 256
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 2}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e19045168c56844941c64aa0238372
+      internalID: -1290269382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 750
+        width: 256
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 2}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd90b278bb08e4428a2b267cf519085
+      internalID: 1308381113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_10
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 750
+        width: 256
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 2}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6abde32e744e043862064acfb133c8
+      internalID: 1552282430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 750
+        width: 256
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 2}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f2b112f3eebc754c8d1cb87ed482153
+      internalID: 846552348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e4b2ad3f2c52a4ca09b1a7399d8a72
+      internalID: -1095932301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 492
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4672d3357850bbd46956baa22f78d11c
+      internalID: 694406815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 492
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b4ee1d15410a44abc19838d4b50dbd
+      internalID: -602639951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 492
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5975d25a1c2fa145a22a1be790026e7
+      internalID: -568977950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090a1bd6e42e95247bf51bf44f3e55ec
+      internalID: -1628995575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 236
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ebb6d48029ed54da06747fa10f278b
+      internalID: 205433836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 236
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbf05c820fbcef84e938d2d8c5f57fed
+      internalID: -1391519498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 236
+        width: 256
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a511555434efa614b8aa40f1ed76a602
+      internalID: -1884195008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 4}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b5a9b45bd4c96246bb8761342c2b781
+      internalID: 1949004042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 4}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3497d8aa41318f84eab1777931bd3aa3
+      internalID: -734342986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 4}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd9cf62cd39cc544ac4ecd798eac45f
+      internalID: 1930512508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scholar Sprite Sheet_ Walking, Jumping, Climbing_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1
+        width: 256
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 4}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa8af9ba45e6a5b4c8c1a8d0aaa02a31
+      internalID: 769615921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_0: -454082313
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_1: 410482845
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_10: 1552282430
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_11: 846552348
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_12: -1095932301
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_13: 694406815
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_14: -602639951
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_15: -568977950
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_16: -1628995575
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_17: 205433836
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_18: -1391519498
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_19: -1884195008
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_2: 336249642
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_20: 1949004042
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_21: -734342986
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_22: 1930512508
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_23: 769615921
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_3: -386667518
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_4: -1816468851
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_5: 532405746
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_6: -1622903780
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_7: -2101808932
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_8: -1290269382
+      Scholar Sprite Sheet_ Walking, Jumping, Climbing_9: 1308381113
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

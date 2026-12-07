@@ -1,0 +1,80 @@
+1. 
+	• /[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.vs/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.apk
+*.unitypackage
+Use code with caution.
+	• Klik Save.
+2. Cek Jumlah File yang Tersisa & Push Ulang
+	• Setelah disimpan, jumlah changed files di pojok kiri atas akan langsung menyusut drastis (hanya menyisakan folder penting seperti Assets, Packages, dan ProjectSettings).
+	• Isi pesan commit di kiri bawah, klik Commit to main, lalu klik Push origin (atau Publish repository) di bar bagian atas.
+Catatan Tambahan:
+• Lokasi Folder Unity: Dari screenshot, folder proyek Unity kamu (Tugas Tengah Semester...) berada di dalam sub-folder repo. Pastikan aturan di .gitignore tidak memakai tanda garis miring / di paling depan (misal cukup tulis [Ll]ibrary/ dan [Tt]emp/ tanpa /) agar aturan ignore tetap berlaku meskipun proyek Unity berada di dalam sub-folder.
+• Aset Besar (>100 MB): Jika setelah pakai .gitignore masih gagal push karena ada file aset pribadi (seperti model 3D, video, atau tekstur) di folder Assets yang ukurannya di atas 100 MB, kamu perlu mengaktifkan Git LFS (Large File Storage).
+Kalau masih muncul pesan error saat push, kasih tahu saja:
+• Teks pesan error persisnya yang muncul di GitHub Desktop
+• Apakah kamu memakai aset 3D/audio berukuran besar (di atas 100 MB) di dalam folder Assets
++8
+• 
+Unity Discussions
+Cannot push project to the Github (Permission denied)
+January 5, 2024 — Git Ignore for Unity: Essential Unity folders like `Temp`, `Library`, and `Logs` should be ignored in your Git repository. The pri...
+• 
+GitHub
+Unity.gitignore
+# File metadata and controls 138 lines (116 loc) · 3.43 KB · Code owner: @github/gitignore-maintainers Raw Copy raw file Download ...
+• 
+DEV Community
+Deal with large file in Unity Project
+May 21, 2024 — There is the default restriction of github that player cannot upload move than 100.00MB file. However, Unity projects sometimes ha...
+Show all
+
+blm gw commit. what do i do, gw cuma mau up folder ke github
+
+Karena belum kamu commit, posisinya sekarang sangat aman. Kamu cukup menyaring folder bawaan Unity (Library, Temp, dll.) lewat menu Ignored Files sebelum klik Commit, supaya ukuran upload-nya kecil dan langsung lolos saat di-push ke GitHub.
+Ikuti 4 langkah ini di jendela GitHub Desktop yang sedang kamu buka:
+
+1. Buka Pengaturan Ignored Files
+
+• Klik menu Repository di pojok kiri atas aplikasi (sebelah Edit dan View).
+• Pilih Repository Settings...
+• Klik tab Ignored Files di bagian kiri.
+
+2. Masukkan Aturan Filter Unity
+
+• Hapus tulisan apa pun yang ada di kotak teks tersebut, lalu salin dan tempel daftar ini:text
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vs/
+.vscode/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.apk
+*.unitypackage
